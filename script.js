@@ -18,4 +18,4 @@ setInterval(updateTime, 1000);
 
 let godot = new App("godot","index.icon.png");
 
-godot.onOpen();
+godot.open();

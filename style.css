@@ -12,6 +12,8 @@ body {
     background-color: rgba(237, 237, 237, .6);
     display: flex;
     justify-content:space-around;
+
+    align-items:center;
 }
 
 .window {
@@ -29,4 +31,35 @@ body {
     height: 10px;
     display: flex;
     justify-content:space-between;
+}
+
+/*I dont even know what I put in here it's just searching over and over until it looked correct*/
+.taskbar-app {
+    height: 80%;
+    aspect-ratio: 1;
+
+    box-sizing: border-box;
+    min-width:0;
+    flex-shrink:0;
+    position:absolute;
+
+    display:flex;
+    justify-content: center;
+    
+    object-fit: contain;
+    flex-shrink: 0;
+
+    background-color:transparent;
+    border:none;
+    border-radius:5px;
+
+    margin-top: 0;
+    margin-bottom: 0;
+    align-self: center; 
+    
+    
+}
+
+.taskbar-app:hover {
+    background-color:rgba(237, 237, 237, .6);
 }

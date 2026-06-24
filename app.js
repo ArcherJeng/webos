@@ -7,12 +7,12 @@ export class App {
         this.window = null;
     }
 
-    onOpen() {
+    open() {
         this.window = this.createWindow(this.name,this.icon);
         //startup the script for the app
     }
 
-    onClose() {
+    close() {
         //close script for the app
         
     }
