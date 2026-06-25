@@ -1,4 +1,4 @@
-const headerSuffix = "-window-header";
+const headerSuffix = "-header";
 
 export class App {
     constructor(name,icon) {
@@ -22,6 +22,7 @@ export class App {
         newWindow.className = "window";
         newWindow.id = name+"-window";
         newWindow.innerHTML = "<h1>hi</h1><p>super cool thing</p>";
+
         this.createHeader(newWindow,name,icon);
         this.enableDragElement(newWindow);
 
@@ -36,8 +37,9 @@ export class App {
         let currX = 0;
         let currY = 0;
 
-        let headerElement = document.getElementById(element.id + headerSuffix);
+        let headerElement = element.querySelector("." + "window-header");
         if (headerElement) {
+            console.log("header found");
             headerElement.onmousedown = startDragging;
         } else {
             element.onmousedown = startDragging;
@@ -81,7 +83,6 @@ export class App {
         newHeader.id = element.id + headerSuffix;
         newHeader.className = "window-header";
         
-
 
         element.prepend(newHeader);
     }
